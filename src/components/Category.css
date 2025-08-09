@@ -1,0 +1,9 @@
+.card1
+{
+  margin-left: 100px;
+  margin-bottom: 100px;
+  margin-right: 200px;
+  background-color: purple;
+  box-shadow: inset;
+  background: -moz-radial-gradient();
+}
